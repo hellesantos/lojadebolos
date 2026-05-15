@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Cupcake | Monte seu bolo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Sweet Cupcake</div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="#builder">Monte seu bolo</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+    <button class="cart-button" id="cartButtonBuilder" aria-label="Abrir carrinho">
+      <span class="cart-icon">🛒</span>
+      <span class="cart-count" id="cartCountBuilder">0</span>
+    </button>
+  </header>
+
+  <aside class="mini-cart-panel" id="miniCartPanelBuilder">
+    <div class="mini-cart-header">
+      <h2>Seu carrinho</h2>
+      <button class="close-cart" id="closeCartBuilder">✕</button>
+    </div>
+    <div class="cart-items" id="cartItemsBuilder">
+      <p class="empty-cart">Carrinho vazio. Adicione seu bolo customizado!</p>
+    </div>
+    <div class="cart-summary">
+      <span>Total</span>
+      <span class="cart-total" id="cartTotalBuilder">R$ 0,00</span>
+    </div>
+  </aside>
+
+  <main class="builder-page">
+    <section class="builder-intro">
+      <h1>Monte seu bolo dos sonhos</h1>
+      <p>Arraste os ingredientes para a área do bolo e veja sua criação ganhar vida.</p>
+    </section>
+
+    <section class="builder-layout" id="builder">
+      <div class="cake-preview-area">
+        <div class="cake-preview" id="cakePreview" ondragover="allowDrop(event)" ondrop="drop(event)">
+          <img id="plate" src="images/builder/plate.png" alt="Prato de bolo" />
+          <img id="base" class="cake-layer" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Base do bolo" />
+          <img id="recheio" class="cake-layer" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Recheio do bolo" />
+          <img id="cobertura" class="cake-layer" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Cobertura do bolo" />
+          <img id="topping" class="cake-layer" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Topping do bolo" />
+          <img id="pipingBag" src="images/builder/piping-bag.png" alt="Saco de confeitar" />
+          <div class="drop-hint">Solte os ingredientes aqui</div>
+        </div>
+
+        <div class="builder-actions">
+          <button id="resetCake" class="pill-button">Resetar bolo</button>
+          <button id="addCustomCake" class="pill-button primary">Adicionar bolo customizado ao carrinho</button>
+        </div>
+      </div>
+
+      <aside class="ingredients-panel">
+        <div class="ingredient-card" draggable="true" ondragstart="drag(event)" data-type="base" data-id="1">
+          <strong>Base 1</strong>
+          <span>Base macia de baunilha</span>
+        </div>
+        <div class="ingredient-card" draggable="true" ondragstart="drag(event)" data-type="base" data-id="2">
+          <strong>Base 2</strong>
+          <span>Base rica de chocolate</span>
+        </div>
+        <div class="ingredient-card" draggable="true" ondragstart="drag(event)" data-type="recheio" data-id="1">
+          <strong>Recheio 1</strong>
+          <span>Recheio morango</span>
+        </div>
+        <div class="ingredient-card" draggable="true" ondragstart="drag(event)" data-type="recheio" data-id="2">
+          <strong>Recheio 2</strong>
+          <span>Recheio chocolate</span>
+        </div>
+        <div class="ingredient-card" draggable="true" ondragstart="drag(event)" data-type="cobertura" data-id="1">
+          <strong>Cobertura 1</strong>
+          <span>Chocolate cremoso</span>
+        </div>
+        <div class="ingredient-card" draggable="true" ondragstart="drag(event)" data-type="cobertura" data-id="2">
+          <strong>Cobertura 2</strong>
+          <span>Glacê cremoso</span>
+        </div>
+        <div class="ingredient-card" draggable="true" ondragstart="drag(event)" data-type="topping" data-id="1">
+          <strong>Topping 1</strong>
+          <span>Granulado colorido</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section feedback" id="feedback">
+      <div class="section-header">
+        <h2>Feedback</h2>
+        <p>Os clientes adoram criar bolos exclusivos com a gente.</p>
+      </div>
+      <div class="feedback-grid">
+        <article class="feedback-card">
+          <p>"Super divertido e fácil. O bolo ficou lindo!"</p>
+          <span class="review-author">– Camila P.</span>
+        </article>
+        <article class="feedback-card">
+          <p>"A emoção de arrastar ingredientes é muito fofa."</p>
+          <span class="review-author">– Miguel T.</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Sweet Cupcake © 2026. Crie doces momentos com um clique.</p>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/builder.js"></script>
+</body>
+</html>
